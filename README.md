@@ -1,4 +1,4 @@
-# SPOILER: You need to build it yourself
+# SPOILER: You need to make it yourself
 
 # Camgobeg One P1 Pro
 
