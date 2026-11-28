@@ -1,4 +1,4 @@
-# CAMGOBEG One P1 Pro
+# Camgobeg One P1 Pro
 
 <p align="center">
   <strong>LINUXIBILITY.</strong><br/>
