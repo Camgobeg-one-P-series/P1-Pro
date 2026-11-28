@@ -35,7 +35,7 @@ We believe that unlocking a bootloader, installing another operating system or e
 | RAM | 6 GB LPDDR5 |
 | GPU | Imagination PowerVR BXM-4-64 |
 | NPU | Up to 3 TOPS |
-| Primary Android platform | Manufacturer Android 13 BSP |
+| Primary Android platform | Manufacturer Android 16 BSP |
 | Additional OS target | Android 16 and Linux |
 
 Hardware compatibility and peripheral integration are subject to testing on the physical board.
