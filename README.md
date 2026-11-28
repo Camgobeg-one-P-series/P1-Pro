@@ -1,3 +1,5 @@
+# SPOILER: You need to build it yourself
+
 # Camgobeg One P1 Pro
 
 <p align="center">
