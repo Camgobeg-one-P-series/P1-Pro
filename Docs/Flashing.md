@@ -1,5 +1,5 @@
 # ARE YOU READY? YES! FLASH!
-##Base Firmware
+## Base Firmware
 ---
 - Download `PhoenixCard` and `Base Android 16 Image`.
 - Unpack the `Base Android 16 Image` and `PhoenixCard`.
